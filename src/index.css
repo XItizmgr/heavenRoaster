@@ -20,3 +20,25 @@
   --font-sans: "Antonio", sans-serif;
   --font-paragraph: "ProximaNova, sans-serif";
 }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #faeade;
+  color: #523122;
+  font-family: "Antonio", sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+
+@layer utilities{
+  .flex-center{
+    @apply flex justify-center items-center;
+  }
+  .col-center{
+    @apply flex flex-col justify-center items-center
+  }
+}

@@ -1,9 +1,11 @@
 import Navbar from "./components/Navbar"
+import Home from "./sections/Home"
 
 function App() {
   return (
   <main>
     <Navbar/>
+    <Home/>
   </main>
   )
 }
